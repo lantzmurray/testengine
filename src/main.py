@@ -19,6 +19,9 @@ class TestEngineApp:
         # Set up window close event handler
         self.root.protocol("WM_DELETE_WINDOW", self.on_window_close)
         
+        # Create necessary directories on first run
+        self.ensure_directories_exist()
+        
         # Initialize database with error handling
         try:
             self.db = TestEngineDB()
@@ -1921,6 +1924,33 @@ class TestEngineApp:
                 self.finish_test_with_grading()
             else:
                 return  # Stay in test
+    
+    def ensure_directories_exist(self):
+        """Create necessary directories if they don't exist"""
+        directories = [
+            'raw_files',
+            'Docs'
+        ]
+        
+        for directory in directories:
+            if not os.path.exists(directory):
+                try:
+                    os.makedirs(directory, exist_ok=True)
+                    print(f"Created directory: {directory}")
+                except Exception as e:
+                    print(f"Warning: Could not create directory {directory}: {str(e)}")
+        
+        # Create sample_questions.txt if it doesn't exist
+        sample_file = os.path.join('raw_files', 'sample_questions.txt')
+        if not os.path.exists(sample_file):
+            try:
+                with open(sample_file, 'w', encoding='utf-8') as f:
+                    f.write("# Sample Questions File\n")
+                    f.write("# Add your questions here in the supported format\n")
+                    f.write("# This file serves as a template for importing questions\n")
+                print(f"Created sample file: {sample_file}")
+            except Exception as e:
+                print(f"Warning: Could not create sample file: {str(e)}")
     
     def run(self):
         """Start the application"""

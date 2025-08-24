@@ -1,0 +1,11 @@
+raw_files/
+logs/
+logs.txt
+*.log
+*.log.*
+data/
+debug/
+debug_*/
+*.db
+*.sqlite
+*.sqlite3
