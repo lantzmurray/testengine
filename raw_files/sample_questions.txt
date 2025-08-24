@@ -1,0 +1,82 @@
+Oracle AI Vector Search Sample Questions
+========================================
+
+1. What is the primary purpose of Oracle AI Vector Search?
+A) To perform traditional SQL queries
+B) To perform semantic search on unstructured data
+C) To create database backups
+D) To manage user permissions
+Correct Answer: B
+Explanation: Oracle AI Vector Search is designed to perform semantic search operations on unstructured data using vector embeddings.
+
+2. Which embedding model is recommended for text vectorization in Oracle AI Vector Search?
+A) Word2Vec
+B) BERT-based models
+C) Oracle's proprietary embedding models
+D) GloVe embeddings
+Correct Answer: C
+Explanation: Oracle AI Vector Search works best with Oracle's optimized embedding models for maximum performance and compatibility.
+
+3. What is the maximum dimension size for vectors in Oracle Database?
+A) 1024
+B) 4096
+C) 65536
+D) 131072
+Correct Answer: C
+Explanation: Oracle Database supports vectors with up to 65,536 dimensions for comprehensive semantic representation.
+
+4. Which SQL function is used for vector similarity search?
+A) VECTOR_DISTANCE()
+B) SIMILARITY_SEARCH()
+C) VECTOR_MATCH()
+D) SEMANTIC_QUERY()
+Correct Answer: A
+Explanation: The VECTOR_DISTANCE() function calculates the distance between vectors for similarity search operations.
+
+5. What indexing method provides the fastest approximate search?
+A) B-tree indexing
+B) IVF (Inverted File)
+C) Hash indexing
+D) Bitmap indexing
+Correct Answer: B
+Explanation: IVF (Inverted File) indexing provides efficient approximate nearest neighbor search for large vector datasets.
+
+6. Which distance metric is commonly used for text similarity?
+A) Euclidean distance
+B) Manhattan distance
+C) Cosine similarity
+D) Hamming distance
+Correct Answer: C
+Explanation: Cosine similarity is preferred for text vectors as it measures the angle between vectors, ignoring magnitude differences.
+
+7. What is the purpose of vector quantization in Oracle AI Vector Search?
+A) To increase vector dimensions
+B) To reduce storage requirements and improve search speed
+C) To encrypt vector data
+D) To backup vector indexes
+Correct Answer: B
+Explanation: Vector quantization reduces storage requirements and improves search performance by compressing vector representations.
+
+8. Which Oracle Database version first introduced AI Vector Search?
+A) Oracle 19c
+B) Oracle 21c
+C) Oracle 23c
+D) Oracle 24c
+Correct Answer: C
+Explanation: Oracle AI Vector Search was introduced as a new feature in Oracle Database 23c.
+
+9. What is the recommended approach for handling large vector datasets?
+A) Store all vectors in memory
+B) Use partitioning and appropriate indexing strategies
+C) Avoid using indexes
+D) Use only exact search methods
+Correct Answer: B
+Explanation: For large datasets, partitioning combined with appropriate indexing strategies provides optimal performance.
+
+10. Which programming language has the best support for Oracle AI Vector Search?
+A) Python
+B) Java
+C) C++
+D) All of the above
+Correct Answer: D
+Explanation: Oracle AI Vector Search provides comprehensive APIs and drivers for Python, Java, C++, and other major programming languages.

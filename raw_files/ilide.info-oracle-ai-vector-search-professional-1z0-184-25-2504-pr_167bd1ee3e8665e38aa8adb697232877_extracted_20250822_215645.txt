@@ -1,0 +1,505 @@
+Extracted from: ilide.info-oracle-ai-vector-search-professional-1z0-184-25-2504-pr_167bd1ee3e8665e38aa8adb697232877.pdf
+Extraction Date: 2025-08-22 21:56:45
+==================================================
+
+Exam 1Z0-184-25: Oracle AI Vector Search Professional
+1. When generating vector embeddings outside the database, what is the most suitable
+option for storing the embeddings for later use?
+1. in a CSV file
+2. in a binary FVEC file with the relational data in a CSV file
+3. in the database as BLOB (Binary Large Object) data
+4. in a dedicated vector database
+2. When generating vector embeddings for a new dataset outside of Oracle Database 23ai,
+which factor is crucial to ensure meaningful similarity search results?
+1. The choice of programming language used to process the dataset (for example, Python,
+Java)
+2. The physical location where the vector embeddings are stored
+3. The storage format of the new dataset (for example, CSV, JSON)
+4. The same vector embedding model must be used for vectorizing the data and creating a
+query vector
+3. You are working with vector search in Oracle Database 23ai and need to ensure the
+integrity of your vector data during storage and retrieval. Which factor is crucial for
+maintaining the accuracy and reliability of your vector search results?
+1. Using the same embedding model for both vector creation and similarity search
+2. Regularly updating vector embeddings to reflect changes in the source data
+3. The specific distance algorithm employed for vector comparisons
+4. The physical storage location of the vector data
+4. Which DDL operation is NOT permitted on a table containing a VECTOR column in Oracle
+Database 23ai?
+1. Creating a new table using CTAS CREATE TABLE AS SELECT that includes the VECTOR
+column from the original table
+2. Dropping an existing VECTOR column from the table
+3. Modifying the data type of an existing VECTOR column to a non-VECTOR type
+4. Adding a new VECTOR column to the table
+5. Which SQL statement correctly adds a VECTOR column named v with 4 dimensions and
+FLOAT32 format to an existing table named my_table?
+1. ALTER TABLE my_table MODIFY (V VECTOR(4, FLOAT32))
+2. ALTER TABLE my_table ADD (V VECTOR(4, FLOAT32))
+3. UPDATE my_table SET v = VECTOR(4, FLOAT32)
+4. ALTER TABLE my_table ADD v VECTOR(4, FLOAT32)
+6. A machine learning team is using IVF indexes in Oracle Database 23ai to find similar
+images in a large dataset. During testing, they observe that the search results are often
+incomplete, missing relevant images. They suspect the issue is in the number of
+partitions probed. How should they improve the search accuracy?
+1. Add the TARGET_ACCURACY clause to the query with a higher value to raise the accuracy
+2. Change the index type to HNSW for better accuracy
+3. Increase the VECTOR MEMORY SIZE initialization parameter
+4. Re-create the index with a higher EFCONSTRUCTION value
+7. What happens when querying with an IVF index if you increase the value of the
+NEIGHBOR PARTITION probes parameter?
+1. The number of centroids decreases
+2. Accuracy decreases
+3. Index creation time is reduced
+4. More partitions are probed, improving accuracy, but also increasing query latency
+8. Which PL/SQL package is primarily used for interacting with Generative AI services in
+Oracle Database 23ai?
+1. DBMS_AI
+2. DBMS_ML
+3. DBMS_VECTOR_CHAIN
+4. DBMS_GENAI
+9. Which SQL function is used to create a vector embedding for a given text string in Oracle
+Database 23ai?
+1. GENERATE_EMBEDDING
+2. CREATE_VECTOR_EMBEDDING
+3. EMBED_TEXT
+4. VECTOR_EMBEDDING
+10. Which PL/SQL function converts documents such as PDF, DOC, JSON, XML, or HTML to
+plain text?
+1. DBMS_VECTOR.TEXT_TO_PLAIN
+2. DBMS_VECTOR_CHAIN.UTL TO TEXT
+3. DBMS_VECTOR_CHAIN.UTL_TO_CHUNKS
+4. DBMS_VECTOR.CONVERT_TO_TEXT
+11. What is the primary purpose of the DBMS_VECTOR_CHAIN_UTL_TO_CHUNS package in a
+RAG application?
+1. To generate vector embeddings from a text document
+2. To load a document into the database
+3. To split a large document into smaller chunks to improve vector quality by minimizing
+token truncation
+4. To convert a document into a single, large text string
+12. What is the first step in setting up the practice environment for Select AI?
+1. Optionally create an OCI compartment
+2. Create a policy to enable access to OCI Generative AI
+3. Drop any compartment that does not use OCI Generative AI
+13. How is the security interaction between Autonomous Database and OCI Generative AI
+managed in the context of Select AI?
+1. By encrypting all communication between the Autonomous Database and OCI Generative
+AI using TLS/SSL protocols
+2. By utilizing Resource Principals, which grant the Autonomous Database instance access
+to OCI Generative AI without exposing sensitive credentials
+3. By establishing a secure VPN tunnel between the Autonomous Database and OCI
+Generative AI service
+4. By requiring users to manually enter their OCI API keys each time they execute a natural
+language query
+14. You are storing 1,000 embeddings in a VECTOR column, each with 256 dimensions using
+FLOAT32. What is the approximate size of the data on disk?
+1. 1 MB
+2. 4 MB
+3. 256 KB
+4. 1 GB
+15. Which Oracle Cloud Infrastructure (OC) service is directly integrated with Select AI?
+1. OCI Language
+2. OCI Generative AI
+3. OCI Vision
+4. OCI Data Science
+16. Which is NOT a feature or capability related to AI and Vector Search in Exadata?
+1. Native Support for Vector Search Only within the Database Server
+2. Vector Replication with Golden Gate
+3. Loading Vector Data using SQL*Loader
+4. AI Smart Scan
+17. Which statement best describes the core functionality and benefit of Retrieval
+Augmented Generation (RAG) in Oracle Database 23ai?
+1. It empowers LLMs to interact with private enterprise data stored within the database,
+leading to more context aware and precise responses to user queries
+2. It primarily aims to optimize the performance and efficiency of LLMs by using advanced
+vector data retrieval techniques, thus minimizing response times, and reducing
+computational overhead
+3. It allows users to train their own specialized LLMs directly within the Oracle database
+environment using their internal data, thereby reducing the reliance on external ai
+providers.
+4. It enables Large Language Models(LLMs) to access and process real-time data streams
+from diverse sources to generate the most up-to-date insights
+18. If a query vector uses a different distance metric than the one used to create the index,
+what happens?
+1. The query fails.
+2. An exact match search is triggered.
+3. The index automatically updates.
+4. A warning is logged, but the query executes.
+19. What are the key advantages and considerations of using Retrieval Augmented
+Generation (RAG) in the context of Oracle AI Vector Search?
+1. It excels at optimizing the performance and efficiency of LLM inference through advanced
+caching and precomputation techniques, leading to faster response times but potentially
+storage requirements.
+2. It prioritizes real-time data extraction and summarization from various sources to ensure
+the LLM always has the most up-to-date information
+3. It focuses on training specialized LLMs within the database environment for specific tasks,
+offering greater control over model behavior and data privacy but potentially requiring
+more development effort.
+4. It leverages existing database security and access controls, thereby enabling secure and
+controlled access to both the database content and the LLM
+20. Which Python library is used to vectorize text chunks and the user's question in the
+following example?
+import oracledb
+connection = oracledb.connect(user-un, password-pw, dsn-es)
+table name - . sentence_transformers
+2. oci
+3. oracledb
+4. json
+21. What is the function of the COS INE parameter in the SQL query used to retrieve similar
+vectors?
+1. It filters out vectors with a cosine similarity below a certain threshold.
+2. It converts the vectors to a format compatible with the SQL database.
+3. It indicates that the cosine distance metric should be used to measure similarity between
+vectors.
+4. It specifies the type of vector encoding used in the database.
+22. You are tasked with finding the closest matching sentences across books, where each
+book has multiple paragraphs and sentences. Which SQL structure should you use?
+1. GROUP BY with vector operations.
+2. FETCH PARTITIONS BY clause.
+3. A nested query with ORDER BY.
+4. Exact similarity search with a single query vector
+23. In the following Python code, what is the significance of prepending the source filename
+to each text chunk before storing it in the vector database?
+docs = [{"text": filename + "|" + section, "path": filename} for filename, sections in
+faqs.items() for section in sections]
+# Sample the resulting data
+docs[:2]
+1. It preserves context and aids in the retrieval process by associating each vectorized
+chunk with its original source file.
+2. It helps differentiate between chunks from different files but has no impact on
+vectorization.
+3. It speeds up the vectorization process by providing a unique identifier for each chunk.
+4. It improves the accuracy of the LLM by providing additional training data.
+24. How does an application use vector similarity search to retrieve relevant information
+from a database, and how is this information then integrated into the generation
+process?
+1. Encodes the question and database chunks into vectors, finds the most similar (top-k)
+database entries, and includes them in the LLM prompt
+2. Trains a separate LLM on the database and uses it to answer, ignoring the general LLM.
+3. Converts the question to keywords, searches for matches, and inserts the text into the
+prompt.
+4. Clusters similar text chunks and randomly selects one from the most relevant cluster.
+25. When using SQL*Loader to load vector data for search applications, what is a critical
+consideration regarding the formatting of the vector data within the input CSV file?
+1. Encode vector components in curly braces {}.
+2. As FVEC is a binary format and the vector dimensions have a known width; fixed offsets
+can be used to make parsing the vectors fast and efficient.
+3. Use sparse format for vector data.
+4. Rely on SQL*Loader's automatic normalization of vector data.
+26. Which function is used to generate vector embeddings within an Oracle database?
+1. DBMS_VECTOR_CHAIN_UTL_TO_CHUNKS
+2. DBMS_VECTOR_CHAIN_UTL_TO_TEXT
+3. DBMS_VECTOR_CHAIN_UTL_TO_EMBEDDINGS
+4. DBMS_VECTOR_CHAIN_UTL_TO_GENERATE_TEXT
+27. Which statement best describes the capability of Oracle Data Pump for handling vector
+data in the context of vector search applications?
+1. Data Pump can only export and import vector data if the vector embeddings are stored as
+BLOB, since Large Object types are in the database.
+2. Data Pump fully natively understands vectors as high-level data, and can be used to
+export/import tables of any precision when transferring vector data for vector search
+applications.
+3. Data Pump provides native support for exporting and importing tables containing vector
+data types, facilitating the transfer of vector data for vector search applications.
+4. Because of the complexity of vector data Data Pump requires a specialized plug-in to
+handle the export and import operations involving vector data types.
+28. What happens when you attempt to insert a vector with an incorrect number of
+dimensions into a VECTOR column with a defined number of dimensions?
+1. The database truncates the vector to fit the defined dimensions.
+2. The database pads the vector with zeros to match the defined dimensions.
+3. The insert operation fails, and an error message is thrown.
+4. The database ignores the defined dimensions and inserts the vector as is.
+29. In Oracle Database 23ai, which data type is used to store vector embeddings for
+similarity search?
+1. VECTOR2
+2. BLOB
+3. VECTOR
+4. VARCHAR2
+30. What is created to facilitate the use of OCI Generative AI with Autonomous Database?
+1. An AI profile for OCI Generative AI
+2. A dedicated OCI compartment
+3. A new user account with elevated privileges
+31. Why would you choose to NOT define a specific size for the VECTOR column during
+development?
+1. It impacts the accuracy of similarity searches.
+2. It restricts the database to a single embedding model.
+3. It limits the length of text that can be vectorized.
+4. Different external embedding models produce vectors with varying dimensions and data
+types.
+32. What is the correct order of steps for building a RAG application using PL/SQL in Oracle
+Database 23ai?
+1. Load ONNX Model, Vectorize Question, Load Document, Split Text into Chunks, Create
+Embeddings, Perform Vector Search, Generate Output.
+2. Load Document, Split Text into Chunks, Load ONNX Model, Create Embeddings, Vectorize
+Question, Perform Vector Search, Generate Output.
+3. Vectorize Question, Load ONNX Model, Load Document, Split Text into Chunks, Create
+Embeddings, Perform Vector Search, Generate Output.
+4. Load Document, Load ONNX Model, Split Text into Chunks, Create Embeddings, Vectorize
+Question, Perform Vector Search, Generate Output.
+33. What is the primary purpose of a similarity search in Oracle Database 23ai?
+1. Optimize relational database operations
+2. To compute distances between all data points in a database
+3. To find exact matches in BLOB data
+4. To retrieve the most semantically similar entries using distance metrics between
+different vectors.
+34. What is the advantage of using Euclidean Squared Distance rather than Euclidean
+Distance in similarity search queries?
+1. It is the default distance metric for Oracle AI Vector Search.
+2. It supports hierarchical partitioning of vectors.
+3. It is simpler and faster because it avoids square-root calculations.
+4. It guarantees higher accuracy than Euclidean Distance.
+35. You need to prioritize accuracy over speed in a similarity search for a dataset of images.
+Which should you use?
+1. Approximate similarity search with HNSW indexing and target accuracy of 70%
+2. Multivector similarity search with partitioning
+3. Exact similarity search using a full table scan
+4. Approximate similarity search with IVF indexing and target accuracy of 70%
+36. What is the significance of splitting text into chunks in the process of loading data into
+Oracle AI Vector Search?
+1. To reduce the computational burden on the embedding model
+2. To facilitate parallel processing of the data during vectorization
+3. To minimize token truncation as each vector embedding model has its own maximum
+token limit
+37. What the purpose of the VECTOR_DISTANCE function in Oracle Database 23ai similarity
+search?
+1. To fetch rows that match exact vector embeddings.
+2. To create vector indices for efficient searches
+3. To group vectors by their exact scores
+4. To calculate the distance between vectors using a specified metric
+38. You are asked with creating table to store vector embeddings with the following
+characteristics:
+- Each vector must have exactly 512 dimensions.
+- The dimensions should be stored as 32-bit floating point numbers.
+Which SQL statement should you use?
+1. CREATE TABLE vectors (id NUMBER, embedding VECTOR[512]);
+2. CREATE TABLE vectors (id NUMBER, embedding VECTOR[]);
+3. CREATE TABLE vectors (id NUMBER, embedding VECTOR*, INT8);
+4. CREATE TABLE vectors (id NUMBER, embedding VECTOR(512, FLOAT32));
+39. Which function should you use to determine the storage format of a vector?
+1. VECTOR_DIMENSION_FORMAT
+2. VECTOR_CHUNKS
+3. VECTOR_NORM
+4. VECTOR_EMBEDDING
+40. What security enhancement is introduced in Exadata system software 24ai?
+1. Integration with third party security tool
+2. Enhanced encryption algorithm for data at rest
+3. Snmp security
+41. You need to generate a vector from the string "[1, 2, 3, 4]" in FLOAT32 format with 2
+dimensions. Which function will you use?
+1. TO_VECTOR
+2. VECTOR_DISTANCE
+3. FROM_VECTOR
+4. VECTOR_SERIALIZE
+42. What is the primary purpose of the VECTOR_EMBEDDING function in Oracle Database
+23ai?
+1. To calculate vector dimensions
+2. To calculate vector distances
+3. To serialize vectors into a string
+4. To generate a single vector embedding for data
+43. What is a key characteristic of HNSW vector indexes?
+1. They are hierarchical with multilayered connections
+2. They require exact match for searches
+3. They are disk-based structures
+4. They use hash-based clustering
+44. What is the primary function of AI Smart Scan in Exadata System Software 24ai?
+1. To provide real-time monitoring and diagnostics for AI applications.
+2. To accelerate AI workloads by leveraging Exadata RDMA Memory (XRMEM), Exadata
+Smart ICache, and on-storage processing.
+3. To automatically optimize database queries for improved performance.
+45. Which parameter is used to define the number of closest vector candidates considered
+during HNSW index creation?
+1. EFCONSTRUCTION
+2. VECTOR_MEMORY_SIZE
+3. NEIGHBOURS
+4. TARGET_ACCURACY
+46. You want to quickly retrieve the top-10 matches for a query vector from a dataset of
+billions of vectors, prioritizing speed over exact accuracy. What is the best approach?
+1. Exact similarity search using flat search
+2. Approximate similarity search with a low target accuracy setting
+3. Relational filtering combined with an exact search
+4. Exact similarity search with a high target accuracy setting
+47. Which is a characteristic of an approximate similarity search in Oracle Database 23ai?
+1. It compares every vector in the dataset.
+2. It trades off accuracy for faster performance.
+3. Always guarantees 100% accuracy.
+4. It is slower than exact similarity search.
+48. Which operation is NOT permitted on tables containing VECTOR columns?
+1. SELECT
+2. UPDATE
+3. DELETE
+4. JOIN ON VECTOR columns.
+49. Which is a characteristic of an approximate similarity search in Oracle Database 23ai?
+1. It compares every vector in the dataset.
+2. trades off accuracy for faster performance
+3. Always guarantees 100% accuracy.
+4. It is slower than exact similarity search.
+50. You are tasked to fetch the top five vectors nearest to a query vector, but only for a
+specific category of documents. Which query structure should you use?
+1. Use UNION ALL with vector operation.
+2. Perform the similarity search without a WHERE clause.
+3. Apply relational filters and a similarity search in the query.
+51. What is the primary function of an embedding model in the context of vector search?
+1. To define the schema for a vector database
+2. To execute similarity search operations within a database
+3. To transform text or data into numerical vector representations
+4. To store vectors in a structured format for efficient retrieval
+52. What is the significance of using local ONNX models for embedding within the database?
+1. Support for legacy SQL*Plus clients
+2. Improved accuracy compared to external models
+3. Reduced embedding dimensions for faster processing
+4. Enhanced security because data remains within the database
+53. Which of the following actions will result in an error when using
+VECTOR_DIMENSION_COUNT() in Oracle Database 23ai?
+1. Providing a vector with a dimensionality that exceeds the specified dimension count
+2. Using a vector with a data type that is not supported by the function
+3. Providing a vector with duplicate values for its components
+4. Calling the function on a vector that has been created with to_vector()
+54. An application needs to fetch the top-3 matching sentences from a dataset of books
+while ensuring a balance between speed and accuracy. Which query structure should
+you use?
+1. Approximate similarity search with the VECTOR_DISTANCE function
+2. Exact similarity search with Euclidean distance
+3. Multivector similarity search with approximate fetching and target accuracy
+4. A combination of relational filters and similarity search
+55. You are asked with finding the closest matching sentences across books, where each
+book has multiple paragraphs and sentences. Which SQL structure should you use?
+1. A nested query with ORDER BY
+2. Exact similarity search with a single query vector
+3. GROUP BY with vector operations
+4. FETCH PARTITIONS BY clause
+56. What is the primary difference between the HNSW and IVF vector indexes in Oracle
+Database 23ai?
+1. Both operate identically but differ in memory usage.
+2. OHNSW guarantees accuracy, whereas IVF sacrifices performance for accuracy.
+3. OHNSW uses an in-memory neighbor graph for faster approximate searches, whereas IVF
+uses the buffer cache with partitions
+4. OHNSW is partition based, whereas IVF uses neighbor graphs for indexing.
+57. A database administrator wants to change the VECTOR MEMORY SIZE parameter for a
+pluggable database (PDB) in Oracle Database 23ai. Which SQL command is correct?
+1. ALTER SYSTEM SET vector_memory_size-1G SCOPE-BOTH
+2. ALTER DATABASE SET vector_memory_size=1G SCOPE=VECTOR/
+3. ALTER SYSTEM SET vector_memory_size=1G SCOPE=SGA
+4. ALTER SYSTEM RESET vector_memory_size
+58. Which vector index available in Oracle Database 23ai is known for its speed and
+accuracy, making it a preferred choice for vector search?
+1. Binary Tree (BT) index
+2. Inverted File System (IFS) index
+3. Full-Text (FT) index
+4. Hierarchical Navigable Small World (HNSW) index
+59. What is the purpose of the Vector Pool in Oracle Database 23ai?
+1. To manage database partitioning
+2. To store HNSW vector indexes and IVF index metadata
+3. To enable longer SQL execution
+4. To store non-vector data types
+60. What is the default distance metric used by the VECTOR DISTANCE function if none is
+specified?
+1. Euclidean
+2. Hamming
+3. Cosine
+4. Manhattan
+61. In Oracle Database 23ai, which SQL function calculates the distance between two
+vectors using the Euclidean metric?
+1. L1 DISTANCE
+2. L2 DISTANCE
+3. HAMMING DISTANCE
+4. COSINE DISTANCE
+62. What is a key advantage of using GoldenGate 23ai for managing and distributing vector
+data for AI applications?
+1. Real-time vector data updates across locations
+2. Automatic translation of vector embeddings between formats
+3. Specialized vector embedding compression
+4. Built-in version control for vector data
+63. What happens when you attempt to insert a vector with an incorrect number of
+dimensions into a VECTOR column with a defined number of dimensions?
+1. The database pads the vector with zeros to match the defined dimensions
+2. The database ignores the defined dimensions and inserts the vector as is
+3. The database truncates the vector to fit the defined dimensions
+4. The insert operation fails, and an error message is thrown
+추가문제
+1. What does the VECTOR_NORM function return?
+1. The Euclidean norm or distance between the vector and the origin.
+2. The angle between two vectors
+3. The number of dimensions of a vector
+4. The negated dot product of two vectors
+2. A retail company uses an Oracle Database 23ai HNSW vector index to recommend
+products to customers based on their browsing history.
+The database administrator notices that after restarting the database, product
+recommendations are slower.
+What steps should the administrator take to resolve the issue?
+1. Rebuild the HNSW index or enable automatic reload.
+2. Decrease the VECTOR_MEMORY_SIZE parameter.
+3. Modify the distance metric to DOT.
+4. Adjust the NEIGHBOR PARTITION PROBES parameter for improved accuracy.
+3. Which SQL statement will successfully insert a vector into a table named my_table with a
+single VECTOR column named v?
+1. INSERT INTO my_table VALUES ((1.1, 2.2, 3.3))
+2. INSERT INTO my_table VALUES ('[1.1, 2.2, 3.3]')
+3. INSERT INTO my_table (v) VALUES (1.1, 2.2, 3.3)
+4. INSERT INTO my_table (v) VALUES ('[1.1, 2.2, 3.3]')
+4. What does the VECTOR_NORM function return?
+1. The Euclidean norm or distance between the vector and the origin.
+2. The Manhattan distance between the vector and the origin.
+3. The cosine similarity of the vector with a unit vector.
+4. The maximum value of any component in the vector.
+5. A retail company uses an Oracle Database 23ai HNSW vector index to recommend
+products to customers based on their browsing history. The database administrator notices
+that after restarting the database, product recommendations are slower. What steps should
+the administrator take to resolve the issue?
+1. Rebuild the HNSW index or enable automatic reload.
+2. Increase the memory allocation for the database instance.
+3. Create a new HNSW index with a higher M parameter value.
+4. Schedule index maintenance during off-peak hours.
+6. Which SQL statement will successfully insert a vector into a table named my_table with a
+single VECTOR column named v?
+1. INSERT INTO my_table (v) VALUES (1.1, 2.2, 3.3)
+2. INSERT INTO my_table (v) VALUES (VECTOR(1.1, 2.2, 3.3))
+3. INSERT INTO my_table VALUES (VECTOR[1.1, 2.2, 3.3])
+4. INSERT INTO my_table (v) VALUES ('[1.1, 2.2, 3.3]')
+7. Which SQL query would retrieve the top-10 vectors based on Euclidean distance using
+exact similarity search?
+1. SELECT docID FROM vector_tab WHERE VECTOR_DISTANCE(embedding, :query_vector,
+'EUCLIDEAN') <= 0.5 FETCH FIRST 10 ROWS ONLY;
+2. SELECT docID FROM vector_tab ORDER BY
+VECTOR_DISTANCE(embedding, :query_vector, 'EUCLIDEAN') FETCH FIRST 10 ROWS
+ONLY;
+3. SELECT docID FROM vector_tab WHERE VECTOR_DISTANCE(embedding, :query_vector,
+EUCLIDEAN) <= 0.5 FETCH FIRST 10 ROWS ONLY;
+4. SELECT docID FROM vector_tab ORDER BY
+VECTOR_DISTANCE(embedding, :query_vector, EUCLIDEAN) FETCH EXACT FIRST 10
+ROWS ONLY;
+8. Where are ONNX models stored after being loaded into an Oracle Database instance?
+1. A table that includes BLOB data type
+2. The database system tablespace
+3. An external file system referenced by the database
+4. The database's in-memory area
+9. What is a key advantage of generating vector embeddings outside the database?
+1. Flexibility in choosing specialized embedding models
+2. Reduced computational load on the database
+3. Simplified security management
+4. Better integration with database analytics
+10. How does Select AI RAG leverage vector stores to enhance the capabilities of Large
+Language Models (LLMs)?
+1. Select AI RAG employs vector stores to isolate sensitive data, ensuring LLMs do not have
+direct access to private information.
+2. Select AI RAG leverages vector stores to perform semantic similarity searches, finding
+and adding pertinent information from private data to improve prompts for LLMs.
+3. Select AI RAG uses vector stores to reduce the size of LLM prompts by retrieving only
+the most relevant information, minimizing computational overhead.
+4. Select AI RAG utilizes vector stores for the efficient management and retrieval of large
+volumes of textual data, leading to faster response times from LLMs.
+11. What is the primary function of Select AI in Oracle Autonomous Database?
+1. To eliminate the need for SQL expertise by enabling users to query data using natural
+language
+2. To eliminate the need for manual coding by automatically generating SQL queries for
+complex data analysis tasks
+3. To provide real-time data visualization and reporting tools integrated with Autonomous
+Database
+4. To improve the efficiency of AI applications by training machine learning models
+directly within the database
+12. What does a target accuracy of 80% in an approximate similarity search imply?
+1. The search will process 80% of the dataset.
+2. 80% accuracy seen in the index calculated distances.
+3. Only 80% of the indexed vectors are used.
+4. 80% of the query results will match the exact search results.
+13. Which of the following is NOT a benefit of Select AI?
+1. It provides flexibility in choosing the most suitable large language model.
+2. It leverages Oracle Database security to protect data.
+3. It requires extensive SQL knowledge to formulate complex queries.
